@@ -1,0 +1,16 @@
+{
+  "name": "sharebird-context-pack-skill",
+  "description": "Sharebird marketplace — Context Pack skill for PMMs setting up and maintaining modular product context packs with a guest-interview mode for extracting tacit knowledge from expert teammates.",
+  "owner": {
+    "name": "Sharebird",
+    "email": "hello@sharebird.com",
+    "url": "https://sharebird.com"
+  },
+  "plugins": [
+    {
+      "name": "sharebird-context-pack",
+      "source": ".",
+      "description": "Walks a PMM through setting up an on-disk folder of context packs, runs adversarial-persona guest interviews with expert teammates to extract tacit knowledge, and maintains a stale-pack scan against a Substep 2.6 cadence."
+    }
+  ]
+}

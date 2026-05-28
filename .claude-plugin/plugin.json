@@ -1,0 +1,11 @@
+{
+  "name": "sharebird-context-pack",
+  "description": "Helps a PMM set up and maintain modular product context packs that point an AI sales-enablement agent at approved source materials, with a guest-interview mode that plays an adversarial persona (skeptical CISO, aggressive CFO, etc.) to extract tacit knowledge from expert teammates. Three modes: Setup (scaffold folder + index), Guest interview (live or async), Maintenance (stale-pack scan). Companion to the Sharebird playbook with Gray Hardell (Iterable). Triggers eagerly on phrases like 'set up context packs', 'build a context pack', 'interview my PM about', 'extract security knowledge', 'AI sales agent context', 'tacit knowledge', or anytime a PMM needs to turn approved-source materials + expert knowledge into a structured, maintained corpus.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Sharebird",
+    "email": "hello@sharebird.com"
+  },
+  "homepage": "https://github.com/alexlobert-blip/sharebird-context-pack-skill",
+  "license": "MIT"
+}
